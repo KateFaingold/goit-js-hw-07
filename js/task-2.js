@@ -25,6 +25,7 @@ const images = [
   }
 ];
 
+const gallery = document.querySelector('.gallery');
 
 const galleryItems = images.map(({ url, alt }) => {
   const li = document.createElement('li');
